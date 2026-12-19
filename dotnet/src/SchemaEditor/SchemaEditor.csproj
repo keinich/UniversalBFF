@@ -11,6 +11,24 @@
   <ItemGroup>
     <Compile Remove="DataSchemaEfDataStore.cs" />
     <Compile Remove="IDataSchemaDataStore.cs" />
+    <Compile Remove="ModelDescription\Convenience\SchemaExtensions.cs" />
+    <Compile Remove="ModelDescription\DependentAttribute.cs" />
+    <Compile Remove="ModelDescription\EntitySchema.cs" />
+    <Compile Remove="ModelDescription\FieldSchema.cs" />
+    <Compile Remove="ModelDescription\IndexSchema.cs" />
+    <Compile Remove="ModelDescription\KnownValue.cs" />
+    <Compile Remove="ModelDescription\KnownValueRange.cs" />
+    <Compile Remove="ModelDescription\LookupAttribute.cs" />
+    <Compile Remove="ModelDescription\PrimaryIdentityAttribute.cs" />
+    <Compile Remove="ModelDescription\PrincipalAttribute.cs" />
+    <Compile Remove="ModelDescription\PropertyGroupAttribute.cs" />
+    <Compile Remove="ModelDescription\RelationSchema.cs" />
+    <Compile Remove="ModelDescription\SchemaRoot.cs" />
+    <Compile Remove="ModelDescription\SystemInternalAttribute.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="ModelDescription\ModelDescription.projitems" />
   </ItemGroup>
 
   <ItemGroup>
@@ -31,6 +49,10 @@
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="ModelDescription\Convenience\" />
   </ItemGroup>
 
 </Project>
